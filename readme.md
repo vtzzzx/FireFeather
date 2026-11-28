@@ -65,4 +65,4 @@ Se o instalador avisar que falta o **.NET 8 Desktop Runtime**, baixe em https://
 
 ## Créditos
 
-Desenvolvido inteiramente por **@64_q (x64)**.
+Desenvolvido inteiramente por **@x64_q (x64)**.
