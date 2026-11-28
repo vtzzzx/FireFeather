@@ -30,7 +30,7 @@ Tudo é lido do seu próprio computador. Quando um dado não está disponível, 
 
 ## Como instalar
 
-1. Vá na aba **[Releases](../../releases)** deste repositório.
+1. Vá na aba **[Releases](../../releases)** deste repositório, ou clique no link direto: https://github.com/vtzzzx/FireFeather/blob/2508b3a2b8bdf33f93d4f7a5a7544d73942f3b64/FireFeather-Setup-1.3.9v.exe.
 2. Baixe o arquivo `FireFeather-Setup-1.3.9v.exe`.
 3. Dê duplo clique no arquivo para abrir o instalador.
 4. Se aparecer **"O Windows protegeu seu computador"**, clique em **Mais informações** e depois em **Executar assim mesmo**. Isso acontece porque o instalador ainda não tem assinatura digital. Instale somente se você baixou daqui.
